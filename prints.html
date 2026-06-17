@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prints | Laureta Binakaj</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Laureta Binakaj</a>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="vision.html">The Vision</a>
+        <a href="portraits.html">Portraits</a>
+        <a href="collections.html">Collections</a>
+        <a href="prints.html" class="active">Prints</a>
+        <a href="blog.html">Journal</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section container page-hero">
+      <span class="eyebrow">Shop</span>
+      <h1>Fine art prints designed to arrive ready for display.</h1>
+      <p>Choose from exclusive print releases, signed editions, and ready-to-frame sizes.</p>
+    </section>
+
+    <section class="section container shop-grid" id="product-grid">
+      <!-- Products are rendered by script.js -->
+    </section>
+  </main>
+
+  <div class="cart-drawer" id="cart-drawer" aria-hidden="true">
+    <div class="cart-header">
+      <h2>Your cart</h2>
+      <button class="button button-close" id="cart-close">✕</button>
+    </div>
+    <div class="cart-body" id="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cart-total">$0.00</strong>
+      </div>
+      <button class="button button-primary" id="checkout-button">Checkout</button>
+    </div>
+  </div>
+  <button class="cart-toggle button button-secondary" id="cart-toggle">Cart <span id="cart-count">0</span></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
